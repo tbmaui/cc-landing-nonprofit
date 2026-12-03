@@ -1,0 +1,28 @@
+{
+  "page": "Nonprofit & Government",
+  "repository": "tbmaui/cc-landing-nonprofit",
+  "source_file": "complete-controller-nonprofit-page.zip",
+  "source_sha256": "3bcaa8f683308ef32011eb9fdfe550f945ff7855fd5a425d1bfd1fc41ea8d5e6",
+  "wordpress_pattern": "cc-modern/page-industry-nonprofit",
+  "wordpress_status": "pattern validated; not yet inspected in the WordPress editor",
+  "theme_dependency": {
+    "repository": "tbmaui/complete-controller-modern-theme",
+    "minimum_reviewed_version": "1.3.15"
+  },
+  "review_date": "2026-12-03",
+  "prototype_repository": null,
+  "html_version": {
+    "directory": "html",
+    "standalone": "html/index.html",
+    "fragment": "html/content.html",
+    "wordpress_runtime_required": false,
+    "assets": "html/page-imports",
+    "asset_base": "/page-imports",
+    "font_aliases": {
+      "Montserrat": "CC HTML nonprofit Montserrat",
+      "Old Standard TT": "CC HTML nonprofit Old Standard TT"
+    }
+  },
+  "delivery_version": "v1.1.2",
+  "html_description": "Nonprofit and government accounting services: fund and grant accounting support, board-ready reporting, budget monitoring and audit readiness for organizations that serve others."
+}
