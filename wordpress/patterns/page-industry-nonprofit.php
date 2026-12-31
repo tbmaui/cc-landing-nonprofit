@@ -300,7 +300,7 @@ echo $cc_np_pp( __( 'Nonprofit & Government', 'cc-modern' ), 'cc-eyebrow cc-np-e
 <p class="cc-np-subhead"><?php esc_html_e( 'Financial Clarity for Organizations That', 'cc-modern' ); ?> <em><?php esc_html_e( 'Serve Others', 'cc-modern' ); ?></em></p>
 <!-- /wp:paragraph -->
 <?php
-echo $cc_np_pp( __( 'Every dollar has a purpose. Every financial decision has an impact. Complete Controller provides outsourced bookkeeping and controller services for nonprofit organizations and government entities. We help leadership teams manage resources responsibly, strengthen financial accountability, and make informed decisions that benefit the people and communities they serve.', 'cc-modern' ), 'cc-np-lead' );
+echo $cc_np_pp( __( 'Audit-ready books, with grant and restricted funds tracked separately from your general funds. Every dollar has a purpose. Every financial decision has an impact. Complete Controller provides outsourced bookkeeping and controller services for nonprofit organizations and government entities. We help leadership teams manage resources responsibly, strengthen financial accountability, and make informed decisions that benefit the people and communities they serve.', 'cc-modern' ), 'cc-np-lead' );
 echo $cc_np_pp( __( 'Your commitment is to others. Our commitment is to you.', 'cc-modern' ), 'cc-np-strong' );
 echo cc_modern_np_button( __( 'Get Your Free Quote', 'cc-modern' ) );
 echo $cc_np_cc();
